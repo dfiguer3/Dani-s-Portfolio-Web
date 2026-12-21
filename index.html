@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danixa Figueroa — Portfolio</title>
+  <meta name="description" content="Danixa Figueroa, graphic design student at UT Knoxville. Print, editorial, packaging and campaign work, printed as receipts.">
+  <link rel="icon" href="assets/img/cherry.webp">
+
+  <!-- Fonts: Young Serif (titles) and Cascadia Mono (receipt text) from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:wght@200..700&family=Young+Serif&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       HOMEPAGE
+       Everything inside .home is laid out on a 1440px-wide canvas
+       (the same size as the Figma "home pg" frame).
+       ========================================================= -->
+  <div class="home" id="home">
+
+    <p class="site-name">Danixa Figueroa</p>
+
+    <!-- The printer: metal frame + green screen with scrolling text -->
+    <div class="printer">
+      <div class="screen">
+        <div class="marquee" aria-label="portfolio printing...">
+          <!-- The text is repeated so the loop has no gap. Change all copies if you edit it. -->
+          <div class="marquee-track" aria-hidden="true">
+            <span>portfolio printing...</span><span>portfolio printing...</span><span>portfolio printing...</span><span>portfolio printing...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- The paper slot the intro receipt comes out of -->
+    <div class="slot"><div class="slot-inner"></div></div>
+
+    <!-- ===== INTRO RECEIPT (prints when the page opens) ===== -->
+    <div class="intro-clip">
+      <article class="receipt intro" id="intro">
+        <h1 class="r-title">Danixa Figueroa</h1>
+        <p class="r-sub">Graphic Design</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DATE: <span data-live="date">12/16/2026</span></span><span>TIME: <span data-live="time">02:51:15 PM</span></span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">Graphic design student at UT Knoxville, and an art director in the making. I chase the story first, then make it something you can hold.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Concept Development</span><span>1</span></li>
+          <li><span>Identity Systems</span><span>1</span></li>
+          <li><span>Print Design</span><span>1</span></li>
+          <li><span>Branding</span><span>1</span></li>
+          <li><span>Production &amp; Print Mgmt</span><span>1</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>TOOLS</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Illustrator</span><span>1</span></li>
+          <li><span>InDesign</span><span>1</span></li>
+          <li><span>Photoshop</span><span>1</span></li>
+          <li><span>Figma</span><span>1</span></li>
+        </ol>
+        <hr class="r-line">
+        <h3 class="r-label">CURRENTLY</h3>
+        <div class="r-row r-light"><span>SEEKING:</span><span>Internship ‘27</span></div>
+        <div class="r-row r-light"><span>WORKING:</span><span>Bloom Book &amp; Indv. Project</span></div>
+        <hr class="r-line">
+        <div class="r-totals">
+          <div class="r-row"><span>SUBTOTAL</span><span>Curiosity</span></div>
+          <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+          <div class="r-row"><span>TOTAL</span><span>1 Designer</span></div>
+        </div>
+        <a class="r-nav scroll-cue" href="#projects">&darr; SCROLL FOR PROJECTS &darr;</a>
+        <p class="r-thanks">THX FOR VISITING</p>
+      </article>
+    </div>
+    <button class="skip" id="skip" type="button">SKIP &raquo;</button>
+
+    <!-- =========================================================
+         PROJECT STACKS
+         Each <section class="stack"> is one pile on the homepage.
+         The first receipt is its table of contents; the rest are
+         its projects, in swipe order. To add a project, copy one
+         <article class="receipt project"> block and change it.
+         ========================================================= -->
+    <div class="stacks" id="projects">
+
+    <!-- ===== STACK 1: Editorial & Publication ===== -->
+    <section class="stack" id="editorial" aria-label="Editorial &amp; Publication">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Editorial &amp; Publication</h2>
+        <p class="r-sub">Projects</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 01</span><span>3 ITEMS</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">A collection of editorial and print projects, each with its own brief and audience: a newspaper, two book covers, and three museum brochures.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>The Font Cover</span><span>1</span></li>
+          <li><span>Museum Brochures</span><span>3</span></li>
+          <li><span>Book Covers</span><span>2</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Layout &amp; Type Designer</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>3 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 3: The Font Cover -->
+      <article class="receipt project">
+        <h2 class="r-title">The Font Cover</h2>
+        <p class="r-sub">Editorial &amp; Publication</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 01</span><span>Project 1 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">This newspaper was designed with young and emerging creatives in mind so it takes a more experimental on how content interacts with type and breaks parts of the grid. This take of a newspaper is also supposed to challenge how creatives use digital media today. The articles curated include topics on creatives to look out for, innovative tech, and experimental projects. The Font Cover also has little details that creatives would notice such as CMYK color usage, designed registration marks, Riso images, and much more.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 645px">
+          <img style="left: 1px; top: 0px; width: 492px; height: 645px" src="assets/img/font-cover-newspaper.webp" alt="The Font Cover" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 3: Museum Brochures -->
+      <article class="receipt project">
+        <h2 class="r-title">Museum Brochures</h2>
+        <p class="r-sub">Editorial &amp; Publication</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 01</span><span>Project 2 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">The goal was to establish a visual system for the brochures so then they all speak the same language, yet each have their own quirks and personality to fit the artists’ exhibition. Each brochure comes with a souvenir ticket for guests.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 638px">
+          <img style="left: -1px; top: 0px; width: 361px; height: 384px" src="assets/img/museum-brochure-1.webp" alt="Museum Brochures" loading="lazy">
+          <img style="left: 166px; top: 408px; width: 329px; height: 230px" src="assets/img/museum-brochure-2.webp" alt="Museum Brochures" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 3 of 3: Book Covers -->
+      <article class="receipt project">
+        <h2 class="r-title">Book Covers</h2>
+        <p class="r-sub">Editorial &amp; Publication</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 01</span><span>Project 3 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">Two cover concepts made for UT Press for one of their publications. The goal was to design a cover that expresses what the book is about without being explicit in the design.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 750px">
+          <img style="left: -1px; top: 0px; width: 407px; height: 363px" src="assets/img/book-cover-1.webp" alt="Book Covers" loading="lazy">
+          <img style="left: 88px; top: 387px; width: 407px; height: 363px" src="assets/img/book-cover-2.webp" alt="Book Covers" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+
+    <!-- ===== STACK 2: Bloom Exhibit ===== -->
+    <section class="stack" id="bloom" aria-label="Bloom Exhibit">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Bloom Exhibit</h2>
+        <p class="r-sub">GRDS371</p>
+        <div class="r-art"><img src="assets/img/bloom-logo.webp" width="276" height="175" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 02</span><span>COMPLETE SET</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">One concept carried from the exhibit to the documentation, &amp; smaller individual ones showcased in that exhibit.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Bloom Book</span><span>100</span></li>
+          <li><span>Oui Cinema Photobooth</span><span>1</span></li>
+          <li><span>Opportunity Poster</span><span>1</span></li>
+          <li><span>Zine</span><span>2</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Book Director</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>4 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 4: Bloom Book -->
+      <article class="receipt project">
+        <h2 class="r-title">Bloom Book</h2>
+        <p class="r-sub">Bloom Exhibit</p>
+        <div class="r-art"><img src="assets/img/bloom-logo.webp" width="276" height="175" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 02</span><span>Project 1 of 4</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">As Book Director, I led the team behind Bloom, our class exhibition book featuring 18 students and their partners. I designed the cover, layout, typography, and page structure, directed an assistant, finance lead, and editor, and worked with creative directors and photographers to take the book from concept to a 100-copy print run.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 589px">
+          <img style="left: 6px; top: 3px; width: 484px; height: 586px" src="assets/img/bloom-book.webp" alt="Bloom Book" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">Leading this project taught me how to take charge of a team while collaborating across groups to build one consistent brand for our exhibition.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 4: Oui Cinema Photobooth -->
+      <article class="receipt project">
+        <h2 class="r-title">Oui Cinema Photobooth</h2>
+        <p class="r-sub">Bloom Exhibit</p>
+        <div class="r-art"><img src="assets/img/bloom-logo.webp" width="276" height="175" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 02</span><span>Project 2 of 4</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">For my final individual piece, I drew on my older adult partner's stories of working as an extra in old Bollywood movies. I designed and built a tabletop photobooth and coded its touchpoints to make it work for the exhibition. The photo strip frames are impressionist-style illustrations of his hobbies and loved ones, a nod to his love of impressionist art that also include a lesson I learned from our conversations.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 779px">
+          <img style="left: 323px; top: -9px; width: 168px; height: 251px" src="assets/img/photobooth-strip-2.webp" alt="Oui Cinema Photobooth" loading="lazy">
+          <img style="left: -1px; top: 36px; width: 168px; height: 251px" src="assets/img/photobooth-strip-1.webp" alt="Oui Cinema Photobooth" loading="lazy">
+          <img style="left: 83px; top: 305px; width: 360px; height: 474px" src="assets/img/photobooth.webp" alt="Oui Cinema Photobooth" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">This project showed me how to bring different mediums together into one functional, interactive piece.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 3 of 4: Opportunity Poster -->
+      <article class="receipt project">
+        <h2 class="r-title">Opportunity Poster</h2>
+        <p class="r-sub">Bloom Exhibit</p>
+        <div class="r-art"><img src="assets/img/bloom-logo.webp" width="276" height="175" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 02</span><span>Project 3 of 4</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">The goal for this project was to turn a quote from our partner into a typographic poster. Since my partner loves color and impressionist art, I wove impressionist imagery into the type.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 549px">
+          <img style="left: 132px; top: 7px; width: 361px; height: 542px" src="assets/img/opportunity-poster.webp" alt="Opportunity Poster" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 4 of 4: Zine -->
+      <article class="receipt project">
+        <h2 class="r-title">Zine</h2>
+        <p class="r-sub">Bloom Exhibit</p>
+        <div class="r-art"><img src="assets/img/bloom-logo.webp" width="276" height="175" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 02</span><span>Project 4 of 4</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">This zine explores the connections my partner and I found while celebrating what makes him unique. I wove in the art styles he loves along with our favorite sports teams, past jobs, and big ideas.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 544px">
+          <img style="left: 254px; top: -24px; width: 195px; height: 244px" src="assets/img/zine-2.webp" alt="Zine" loading="lazy">
+          <img style="left: -1px; top: 0px; width: 195px; height: 292px" src="assets/img/zine-1.webp" alt="Zine" loading="lazy">
+          <img style="left: 332px; top: 269px; width: 154px; height: 193px" src="assets/img/zine-4.webp" alt="Zine" loading="lazy">
+          <img style="left: 106px; top: 325px; width: 175px; height: 219px" src="assets/img/zine-3.webp" alt="Zine" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">I loved discovering a new way to construct a zine that went beyond the traditional format I'd been taught.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+
+    <!-- ===== STACK 3: Packaging & Labels ===== -->
+    <section class="stack" id="packaging" aria-label="Packaging &amp; Labels">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Packaging &amp; Labels</h2>
+        <p class="r-sub">Projects</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 03</span><span>3 ITEMS</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">Creating products for a specialized target audience, then planning and directing a staged photoshoot to showcase them.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Loquita</span><span>1</span></li>
+          <li><span>Scorched Santo</span><span>1</span></li>
+          <li><span>Guava-lanche</span><span>1</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Brand Designer &amp; Art Director</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>3 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 3: Loquita -->
+      <article class="receipt project">
+        <h2 class="r-title">Loquita</h2>
+        <p class="r-sub">Packaging &amp; Labels</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 03</span><span>Project 1 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">Loquita is a cocktail mixer made for Gen Z Hispanic drinkers who want more tropical flavor options. The label is meant to be bold, showy, and party-ready, so the bottles stand out on the shelf and make any gathering feel like a celebration.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 1043px">
+          <img style="left: 1px; top: 0px; width: 394px; height: 490px" src="assets/img/loquita-1.webp" alt="Loquita" loading="lazy">
+          <img style="left: 129px; top: 508px; width: 357px; height: 535px" src="assets/img/loquita-2.webp" alt="Loquita" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">It was very rewarding working on this project and learning how to work with foil sheets to get this metallic look.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 3: Scorched Santo -->
+      <article class="receipt project">
+        <h2 class="r-title">Scorched Santo</h2>
+        <p class="r-sub">Packaging &amp; Labels</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 03</span><span>Project 2 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">Scorched Santo is a hot cocoa hot sauce made for spice fanatics who also want a taste of culture. The logo and imagery draw on El Santo, the legendary Mexican masked wrestler, and the lucha libre spirit of bold, fearless heroes that comes with him. The result is a label that feels intense and larger than life.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 656px">
+          <img style="left: -1px; top: 0px; width: 494px; height: 656px" src="assets/img/scorched-santo.webp" alt="Scorched Santo" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 3 of 3: Guavalanche -->
+      <article class="receipt project">
+        <h2 class="r-title">Guavalanche</h2>
+        <p class="r-sub">Packaging &amp; Labels</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 03</span><span>Project 3 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">Guavalanche, a guava habanero hot sauce. The name blends "guava" and "avalanche" to capture a rush of sweet and spicy flavor. The label is printed on lenticular film, so it shifts between cool and hot colors as it moves, mirroring the sauce's mix of sweetness and heat.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 565px">
+          <img style="left: -1px; top: 0px; width: 496px; height: 565px" src="assets/img/guavalanche.webp" alt="Guavalanche" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">I learned how to push packaging past flat print and make something interactive that rewards people for picking it up and turning it in their hands.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+
+    <!-- ===== STACK 4: Posters ===== -->
+    <section class="stack" id="posters" aria-label="Posters">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Posters</h2>
+        <p class="r-sub">Projects</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 04</span><span>3 ITEMS</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">A collection of my poster designs. Each exploring a different approach to typography, imagery, and visual impact.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Learn My Name</span><span>1</span></li>
+          <li><span>Caecilia</span><span>1</span></li>
+          <li><span>Ethics</span><span>1</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Graphic Designer</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>3 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 3: Learn My Name -->
+      <article class="receipt project">
+        <h2 class="r-title">Learn My Name</h2>
+        <p class="r-sub">Posters</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 04</span><span>Project 1 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">A typographic poster that turns a personal experience into a call to action. The bold black title shouts out of an open mouth and spills across the page. Behind it is a red field of names from many cultures. The poster asks people to take the time to learn someone's real name rather than default to an easier one.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 708px">
+          <img style="left: 0px; top: 6px; width: 491px; height: 702px" src="assets/img/learn-my-name.webp" alt="Learn My Name" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <h3 class="r-label">TAKE AWAY</h3>
+        <p class="r-text">Designing this poster taught me how a personal experience can become a message that connects with others, and how type alone can carry emotion and urgency.</p>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 3: Caecilia -->
+      <article class="receipt project">
+        <h2 class="r-title">Caecilia</h2>
+        <p class="r-sub">Posters</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 04</span><span>Project 2 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">A type specimen poster for PMN Caecilia, the humanist slab serif Peter Matthias Noordzij designed in 1991. The poster shows the typeface's structure, weights, and personality, and pairs its letterforms with its history to show what makes it warm, readable, and distinct.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 706px">
+          <img style="left: 0px; top: 0px; width: 497px; height: 706px" src="assets/img/caecilia.webp" alt="Caecilia" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 3 of 3: Ethics -->
+      <article class="receipt project">
+        <h2 class="r-title">Ethics</h2>
+        <p class="r-sub">Posters</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 04</span><span>Project 3 of 3</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">A personal ethics poster that uses a stack of alphabet blocks to show my values as a foundation, built piece by piece and kept in balance, framed by the principles I design by.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 573px">
+          <img style="left: -1px; top: 0px; width: 371px; height: 573px" src="assets/img/ethics.webp" alt="Ethics" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+
+    <!-- ===== STACK 5: Campaign & Events ===== -->
+    <section class="stack" id="campaign" aria-label="Campaign &amp; Events">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Campaign &amp; Events</h2>
+        <p class="r-sub">Projects</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 05</span><span>2 ITEMS</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">Campaign and event design that builds cohesive visual systems for causes, brands, and live experiences.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Ember City Night</span><span>5</span></li>
+          <li><span>Camp Creature Hero</span><span>7</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Graphic Designer</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>2 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 2: Ember City Night -->
+      <article class="receipt project">
+        <h2 class="r-title">Ember City Night</h2>
+        <p class="r-sub">Campaign &amp; Events</p>
+        <div class="r-art"><img src="assets/img/miami-heat-logo.webp" width="195" height="218" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 05</span><span>Project 1 of 2</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">Welcome To Ember City! This themed game night was designed with the idea of rebirth through the flames, when the Miami Heat are on a losing streak. The graphics are meant to lean into this idea with a gothic take, and fire the fans up to come support their team, and ignite the players to show up for their fans. The main logo mark was hand lettered and paired with Respira.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 1345px">
+          <img style="left: -5px; top: 0px; width: 251px; height: 281px" src="assets/img/ember-city-logo.webp" alt="Ember City Night" loading="lazy">
+          <img style="left: 315px; top: 54px; width: 183px; height: 300px" src="assets/img/ember-city-burnie.webp" alt="Ember City Night" loading="lazy">
+          <img style="left: -2px; top: 286px; width: 500px; height: 427px" src="assets/img/ember-city-jersey.webp" alt="Ember City Night" loading="lazy">
+          <video style="left: -5px; top: 737px; width: 500px; height: 329px" src="assets/video/ember-city-banner.mp4" poster="assets/video/ember-city-banner-poster.jpg" muted loop playsinline preload="none" aria-label="Ember City Night video"></video>
+          <video style="left: -5px; top: 1090px; width: 500px; height: 255px" src="assets/video/ember-city-jumbotron.mp4" poster="assets/video/ember-city-jumbotron-poster.jpg" muted loop playsinline preload="none" aria-label="Ember City Night video"></video>
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 2: Camp Creature Hero -->
+      <article class="receipt project">
+        <h2 class="r-title">Camp Creature Hero</h2>
+        <p class="r-sub">Campaign &amp; Events</p>
+        <div class="r-art"><img src="assets/img/creature-hero-logo.webp" width="179" height="214" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 05</span><span>Project 2 of 2</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">This fundraising campaign concept was designed as a virtual summer camp for The Kratt Brothers Creature Hero Foundation, so kids can learn at home and engage with their natural environments around them. My partner and I created a folder mailed to families, filled with activities that are equally educational and entertaining.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 723px">
+          <img style="left: -1px; top: 0px; width: 311px; height: 414px" src="assets/img/creature-hero-box.webp" alt="Camp Creature Hero" loading="lazy">
+          <video style="left: -5px; top: 438px; width: 507px; height: 285px" src="assets/video/creature-hero-box-opening.mp4" poster="assets/video/creature-hero-box-opening-poster.jpg" muted loop playsinline preload="none" aria-label="Camp Creature Hero video"></video>
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+
+    <!-- ===== STACK 6: Objects & 3D ===== -->
+    <section class="stack" id="objects" aria-label="Objects &amp; 3D">
+
+      <!-- Table of contents receipt -->
+      <article class="receipt toc">
+        <h2 class="r-title">Objects &amp; 3D</h2>
+        <p class="r-sub">Projects</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 06</span><span>2 ITEMS</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">ABOUT</h3>
+        <p class="r-text">Physical and three-dimensional work that takes design off the page and into real space, from large-scale sculptural pieces to finished objects.</p>
+        <hr class="r-line">
+        <div class="r-row r-head"><span>SPECIALTIES</span><span>QTY</span></div>
+        <ol class="r-list">
+          <li><span>Cherry Tinker Fort Kit</span><span>1</span></li>
+          <li><span>3D Cherry</span><span>1</span></li>
+        </ol>
+        <hr class="r-line">
+        <div class="r-totals">
+        <div class="r-row"><span>ROLE</span><span>Product Designer</span></div>
+        <div class="r-row"><span>TAX</span><span>Caffeine</span></div>
+        <div class="r-row"><span>TOTAL</span><span>2 Projects</span></div>
+        </div>
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Back to all projects">&larr;</button> SWIPE FOR PROJECTS <button class="arrow" data-go="next" aria-label="First project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 1 of 2: Cherry Tinker Fort Kit -->
+      <article class="receipt project">
+        <h2 class="r-title">Cherry Tinker Fort Kit</h2>
+        <p class="r-sub">Objects &amp; 3D</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 06</span><span>Project 1 of 2</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">I studied various forms of cherry tomatoes, which led to the creation of an interactive take on an everyday veggie, complete with its own packaging and label. The toy alludes to the structure of cherry tomatoes and how they are connected through their vines.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 657px">
+          <img style="left: 2px; top: 0px; width: 493px; height: 657px" src="assets/img/cherry-tinker.webp" alt="Cherry Tinker Fort Kit" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+
+      <!-- Project 2 of 2: 3ft Cherry -->
+      <article class="receipt project">
+        <h2 class="r-title">3ft Cherry</h2>
+        <p class="r-sub">Objects &amp; 3D</p>
+        <div class="r-art"><img src="assets/img/cherry.webp" width="188" height="221" alt=""></div>
+        <hr class="r-line">
+        <div class="r-row"><span>DEPT 06</span><span>Project 2 of 2</span></div>
+        <hr class="r-line">
+        <h3 class="r-label">BRIEF</h3>
+        <p class="r-text">This project challenged me to take an everyday object, a cherry ornament, and scale it up to 3ft. The goal was to get it as visually close to the original object without sacrificing the quality of image and its organic form when using materials such as chip board, paper, and foil balloons for the reflective effect.</p>
+        <hr class="r-line">
+        <h3 class="r-label">FINAL</h3>
+        <div class="r-gallery" style="height: 746px">
+          <img style="left: -1px; top: 0px; width: 336px; height: 444px" src="assets/img/3ft-cherry.webp" alt="3ft Cherry" loading="lazy">
+          <img style="left: 255px; top: 468px; width: 240px; height: 278px" src="assets/img/3ft-cherry-tree.webp" alt="3ft Cherry" loading="lazy">
+        </div>
+        <hr class="r-line">
+        <p class="r-nav"><button class="arrow" data-go="prev" aria-label="Previous">&larr;</button> Next Project <button class="arrow" data-go="next" aria-label="Next project">&rarr;</button></p>
+      </article>
+    </section>
+    </div><!-- /.stacks -->
+  </div><!-- /.home -->
+
+
+  <!-- =========================================================
+       INQUIRY RECEIPT
+       Peeks out of the bottom-right corner. Click it to open the
+       form in the middle of the screen. Click outside it (or press
+       Esc) to send it back to the corner.
+       ========================================================= -->
+  <div class="inquiry" id="inquiry">
+    <button class="inquiry-tab" id="inquiry-tab" type="button" aria-expanded="false" aria-controls="inquiry-receipt">
+      <span class="tab-title">Inquiry</span>
+      <span class="tab-line"></span>
+      <span class="tab-small">WORK ORDER <span id="tab-order">#000000</span></span>
+      <span class="tab-small">TAP TO FILL OUT &uarr;</span>
+    </button>
+
+    <article class="receipt inquiry-receipt" id="inquiry-receipt">
+      <h2 class="r-title">Inquiry/Work Order</h2>
+      <p class="r-sub">Let’s Get In Contact</p>
+      <hr class="r-line">
+
+      <form id="inquiry-form" novalidate>
+        <div class="r-row r-light"><span class="r-strong">DATE</span><span><span data-live="date">12/16/2026</span>&nbsp;&nbsp;&nbsp;<span data-live="time">02:51:15 PM</span></span></div>
+        <div class="r-row r-light"><span class="r-strong">ORDER #</span><span id="order-number">#060226</span></div>
+        <input type="hidden" name="order" id="order-field">
+        <hr class="r-line">
+
+        <label class="r-field"><span>NAME:</span><input type="text" name="name" id="f-name" autocomplete="name" required></label>
+        <label class="r-field"><span>EMAIL:</span><input type="email" name="email" id="f-email" autocomplete="email" required></label>
+        <hr class="r-line">
+
+        <label class="r-label" for="f-message">WHAT CAN I DO FOR YOU?</label>
+        <textarea name="message" id="f-message" rows="8" required
+          placeholder="Tell me who you are, what you're working on, and when you need it — internship, freelance project, or just saying hi."></textarea>
+
+        <!-- Spam trap: people never see this box, bots fill it in -->
+        <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <p class="form-msg" id="form-msg" aria-live="polite"></p>
+        <hr class="r-line">
+
+        <div class="r-row"><span>PREFER EMAIL?</span><a href="mailto:danifigueroa2024@gmail.com">danifigueroa2024@gmail.com</a></div>
+        <div class="r-row"><span>INSTAGRAM</span><a href="https://www.instagram.com/dani.d3signs/" target="_blank" rel="noopener">dani.d3signs</a></div>
+        <!-- TODO: put your LinkedIn profile link in the href below -->
+        <div class="r-row"><span>LINKEDIN</span><a href="https://www.linkedin.com/" target="_blank" rel="noopener">Danixa Figueroa | LinkedIn</a></div>
+
+        <button class="send" type="submit">SEND</button>
+        <p class="r-thanks">TALK SOON &lt;3</p>
+      </form>
+
+      <!-- Shown after the form is sent -->
+      <div class="confirm" id="confirm" hidden>
+        <p class="confirm-big">ORDER RECEIVED ✓</p>
+        <p>Thank you, <span id="confirm-name">friend</span>!</p>
+        <hr class="r-line">
+        <div class="r-row r-light"><span>ORDER</span><span id="confirm-order">#000000</span></div>
+        <hr class="r-line">
+        <p>Dani will be in touch soon.</p>
+        <p class="r-thanks">THX FOR VISITING</p>
+      </div>
+    </article>
+  </div>
+
+
+  <!-- =========================================================
+       STACK VIEWER (filled in by script.js when a stack is opened)
+       ========================================================= -->
+  <div class="viewer" id="viewer" hidden aria-modal="true" role="dialog" aria-label="Projects">
+    <button class="viewer-back" id="viewer-back" type="button">&larr; BACK TO ALL</button>
+    <button class="viewer-arrow prev" id="viewer-prev" type="button" aria-label="Previous receipt">&larr;</button>
+    <button class="viewer-arrow next" id="viewer-next" type="button" aria-label="Next receipt">&rarr;</button>
+    <div class="viewer-track" id="viewer-track"></div>
+    <p class="viewer-count" id="viewer-count" aria-live="polite"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
