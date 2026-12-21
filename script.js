@@ -8,7 +8,7 @@
 
 // Paste your Formspree link here (looks like "https://formspree.io/f/abcd1234").
 // Until it's filled in, the form tells visitors to email you directly.
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formspree.io/f/mwlbryqa";
 
 // Your email, shown if the form can't send.
 const MY_EMAIL = "danifigueroa2024@gmail.com";
