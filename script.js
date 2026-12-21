@@ -314,6 +314,7 @@ const orderNumber = "#" + String(Math.floor(100000 + Math.random() * 900000));
 $("#order-number").textContent = orderNumber;
 $("#tab-order").textContent = orderNumber;
 $("#order-field").value = orderNumber;
+$("#subject-field").value = `New portfolio inquiry — Order ${orderNumber}`;
 
 function openInquiry() {
   inquiry.classList.add("open");
